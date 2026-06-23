@@ -1,0 +1,4 @@
+  echo ERROR: javac not found at "%%JAVAC_EXE%%". 
+ECHO is on.
+  echo Compilation failed. 
+ECHO is on.
